@@ -1,0 +1,77 @@
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 102px;
+}
+nav .imges {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+nav .bten {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+nav .bten a {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 26px;
+  color: rgb(255, 255, 255);
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+}
+nav .bten h6 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 32px;
+  color: rgb(255, 255, 255);
+  line-height: 48px;
+  letter-spacing: 0px;
+}
+nav .bten button {
+  border: 2px solid rgb(255, 255, 255);
+  background: none;
+  padding: 20px 46px;
+}
+
+header .izi {
+  position: absolute;
+  z-index: -1;
+  top: 6;
+}
+header {
+  padding: 46px 118px;
+  background: rgb(35, 48, 0);
+  border: 1px solid rgb(0, 0, 0);
+}
+header h1 {
+  font-family: Rufina;
+  font-weight: 700;
+  font-size: 148px;
+  color: rgb(255, 255, 255);
+  line-height: 152px;
+  letter-spacing: 0px;
+}
+header p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 24px;
+  color: rgb(255, 255, 255);
+  line-height: 140%;
+  letter-spacing: 2%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+/*# sourceMappingURL=index.css.map */
